@@ -1,0 +1,434 @@
+{
+  "kendaraan": [
+    {
+      "id": "9f2c6225-8d07-47f5-ac28-2db8b56b33a6",
+      "nopol": "B 1234 ABC",
+      "jenis": "motor",
+      "kapasitas_berat_maks": 25,
+      "kapasitas_volume_maks": 0.1,
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.768Z",
+      "updated_at": "2026-06-26T16:02:06.768Z"
+    },
+    {
+      "id": "58808ae9-c596-4c3d-af17-b7e1fcc65045",
+      "nopol": "B 5678 DEF",
+      "jenis": "motor",
+      "kapasitas_berat_maks": 25,
+      "kapasitas_volume_maks": 0.1,
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.770Z",
+      "updated_at": "2026-06-26T16:02:06.770Z"
+    },
+    {
+      "id": "f8def666-d256-4b3e-9478-f8f004fe0871",
+      "nopol": "B 9012 GHI",
+      "jenis": "motor",
+      "kapasitas_berat_maks": 25,
+      "kapasitas_volume_maks": 0.1,
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.773Z",
+      "updated_at": "2026-06-26T16:02:06.773Z"
+    },
+    {
+      "id": "cb8c0e9c-7142-4ae1-83e5-f205d451299e",
+      "nopol": "B 3456 JKL",
+      "jenis": "mobil",
+      "kapasitas_berat_maks": 200,
+      "kapasitas_volume_maks": 1.5,
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.775Z",
+      "updated_at": "2026-06-26T16:02:06.775Z"
+    }
+  ],
+  "kurir": [
+    {
+      "id": "f9cfdb5a-8b17-4910-b424-b76894b45e26",
+      "nama": "Budi Santoso",
+      "no_hp": "5f4f5afb1d33c082d3b7f226b37c2e40:1f936cabb202bcceb705bcb97ab4f824",
+      "email": "budi@laundrotruck.com",
+      "password_hash": "$2a$10$7vN34oYF2ZfQG6bC2v1iPeA0r9j7j8cZk3WfG5c5v6B6D1a3s2W3.",
+      "kendaraan_id": "9f2c6225-8d07-47f5-ac28-2db8b56b33a6",
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.781Z",
+      "updated_at": "2026-06-26T16:02:06.781Z"
+    },
+    {
+      "id": "d7539272-b3c4-4875-93de-9b92593b23c6",
+      "nama": "Joko Widodo",
+      "no_hp": "d5c74b8befda643b383773af1c12fd13:aeef55b826cf0c0f7cdb5e8e26b6d304",
+      "email": "joko@laundrotruck.com",
+      "password_hash": "$2a$10$7vN34oYF2ZfQG6bC2v1iPeA0r9j7j8cZk3WfG5c5v6B6D1a3s2W3.",
+      "kendaraan_id": "58808ae9-c596-4c3d-af17-b7e1fcc65045",
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.786Z",
+      "updated_at": "2026-06-26T16:02:06.786Z"
+    },
+    {
+      "id": "4c863308-15d7-437f-af7d-e2dcffd5eb81",
+      "nama": "Andi Wijaya",
+      "no_hp": "84891ca40020c8c1081ab67ad750e988:5e6ca2780c5c69583bfd7b56246b6b8e",
+      "email": "andi@laundrotruck.com",
+      "password_hash": "$2a$10$7vN34oYF2ZfQG6bC2v1iPeA0r9j7j8cZk3WfG5c5v6B6D1a3s2W3.",
+      "kendaraan_id": "f8def666-d256-4b3e-9478-f8f004fe0871",
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.789Z",
+      "updated_at": "2026-06-26T16:02:06.789Z"
+    },
+    {
+      "id": "3655c4f8-a5d9-400d-b4d0-2c10a492e2d4",
+      "nama": "Siti Rahma",
+      "no_hp": "8008d15c6afea15d1b37d8553d3e1eef:8b6cc35e3b164ef2b70e355826de07f6",
+      "email": "siti@laundrotruck.com",
+      "password_hash": "$2a$10$7vN34oYF2ZfQG6bC2v1iPeA0r9j7j8cZk3WfG5c5v6B6D1a3s2W3.",
+      "kendaraan_id": "cb8c0e9c-7142-4ae1-83e5-f205d451299e",
+      "status": "available",
+      "created_at": "2026-06-26T16:02:06.791Z",
+      "updated_at": "2026-06-26T16:02:06.791Z"
+    }
+  ],
+  "pelanggan": [
+    {
+      "id": "b5a8c7e1-e16d-4a22-b0b5-5cbd9a469a1e",
+      "nama": "Rian Ekky",
+      "no_hp": "53305dc005ae7f9ba777cdbd1382a277:fa140da66c43abf5c20fc18f93b26e16",
+      "alamat_lengkap": "ad1e7cf04d2989d3ddf13a8eda5de5e0:f1ea68a8fd3abe7b6253dc634966325fcc6ff4bf81af5e3c5b06a0e3271be18dd0e433b76a88452435684d697f948b84",
+      "geolocation": [
+        -6.2738,
+        106.8206
+      ],
+      "created_at": "2026-06-26T16:02:06.796Z",
+      "updated_at": "2026-06-26T16:02:06.796Z"
+    },
+    {
+      "id": "a46ebbd3-fe86-4066-bd2f-ea7f75329de0",
+      "nama": "Indah Permata",
+      "no_hp": "9d834debde58f7269168710b303ef2c7:bf6844230263db3a8cec6fa347435eb5",
+      "alamat_lengkap": "0bc265dc629dcc20694ef638a26bea7f:09acfa834fa80ac14ce8ec5b01a1d21ccdba9ef6e3bc7eb9f0fae0420eeaeb03c1291271851ec4b12068e5abadad107b",
+      "geolocation": [
+        -6.2715,
+        106.819
+      ],
+      "created_at": "2026-06-26T16:02:06.798Z",
+      "updated_at": "2026-06-26T16:02:06.798Z"
+    },
+    {
+      "id": "721e25f9-bd03-40e6-a44f-40ea7a867aaa",
+      "nama": "Bambang Pamungkas",
+      "no_hp": "fa99107683f86f39f44b573d4bf11a77:184b6116af6060252084a28facdcd133",
+      "alamat_lengkap": "14efca41e86456eb57f51d1024164279:5ddcc0f72581b87907846511d6a2a49b0444923a7dbdf7198bed29e89c54c6ace0018147a9c55b0f7b56f142a16a31d2",
+      "geolocation": [
+        -6.2801,
+        106.8215
+      ],
+      "created_at": "2026-06-26T16:02:06.800Z",
+      "updated_at": "2026-06-26T16:02:06.800Z"
+    },
+    {
+      "id": "a44adf00-ed53-4d99-aa9f-ba0f60da0401",
+      "nama": "Clara Shinta",
+      "no_hp": "468ebeb78a77910c58a4a56624f807ce:6b771943eaf2bf21f70aa7d994fbb7de",
+      "alamat_lengkap": "8f341bbb222c8657a9020f76ed57cec5:d085397bda8825a12ef884e4210f72aa9be1961d90744a47c0d76cf991dc60bdfb2ff843d826c49a612f26916163fb9a",
+      "geolocation": [
+        -6.1915,
+        106.8315
+      ],
+      "created_at": "2026-06-26T16:02:06.803Z",
+      "updated_at": "2026-06-26T16:02:06.803Z"
+    },
+    {
+      "id": "b8658ce0-5d6c-4684-b38f-d6a11fe71e98",
+      "nama": "Dewi Lestari",
+      "no_hp": "a3e5b467d6c281902013404b1bb4625c:7d7c8fe4b78d8d466c5a1f769600b492",
+      "alamat_lengkap": "8a8540a7ea78ccc53694c3589070f120:d598d68b7b31d59df73f43d657b6c7990392961d114615e00b1658986e4beee349205aa85fa83d9e728048ba5d91fdac",
+      "geolocation": [
+        -6.1985,
+        106.8385
+      ],
+      "created_at": "2026-06-26T16:02:06.805Z",
+      "updated_at": "2026-06-26T16:02:06.805Z"
+    },
+    {
+      "id": "c7ff734f-a3b8-476e-89ad-c9cfc9c62b37",
+      "nama": "Eko Patrio",
+      "no_hp": "77a2928b73178fcb33649e4f704a43e4:77e3e8035b1009bdadd77b678b305197",
+      "alamat_lengkap": "6b5863155ee33bb8a01a8c54bc03569a:165dee3f05627ef8c880b0cb8df3bd7f26854dead7dfb183074183d742ae6b4a720b5d047bf4aaff8c3b73fcce420137",
+      "geolocation": [
+        -6.1906,
+        106.7642
+      ],
+      "created_at": "2026-06-26T16:02:06.806Z",
+      "updated_at": "2026-06-26T16:02:06.806Z"
+    },
+    {
+      "id": "eb6eae5a-b8c2-49b2-80e8-be7e88572d9a",
+      "nama": "Ferry Salim",
+      "no_hp": "1b9cf788e391f64002ea5f4542dc19f3:5f16f1d668be55b420c5ce10a7171ae5",
+      "alamat_lengkap": "30775c43a3492e942991b5a8beef0896:451e603a8c3d96477e153b20f2282edf6632872c325532a075214f190128f8012d29729b3d3528d4e8d293e90b30b86fa455875f6fe2214d4387dfc70ed077c4",
+      "geolocation": [
+        -6.188,
+        106.761
+      ],
+      "created_at": "2026-06-26T16:02:06.809Z",
+      "updated_at": "2026-06-26T16:02:06.809Z"
+    },
+    {
+      "id": "8250978b-18fb-4c13-becb-7e092dd379c1",
+      "nama": "Budi Test",
+      "no_hp": "ba5ef77210c9ab2e228bddb9825d4398:7943b1af9e6065f3711a576e761b8228",
+      "alamat_lengkap": "0f53e591eec4d8dda9f6ea67621ca29e:44eff4c5157bf9766f92619970602def846688322e770f0a2586481a4c8e038a9c6fb1e0d3e82a1f25889f6f82195ae8db5e81331ce0929786a73ab83c7cc76a",
+      "geolocation": [
+        -6.197202023834439,
+        106.88489677708446
+      ],
+      "created_at": "2026-06-26T16:02:06.850Z",
+      "updated_at": "2026-06-26T16:02:06.850Z"
+    },
+    {
+      "id": "9c142706-51ab-4662-93e0-5e9d2f2a4e35",
+      "nama": "Siti Test",
+      "no_hp": "479a3d4a1051a159464b1fc87c52a221:a84d43ac19e1b963e2678f67efd17a8c",
+      "alamat_lengkap": "141a7f64a243ee6157201a7429c7f805:b57d33e45bd5da6e37ef6eaba6f91f333f1bcd48138bc58372a080cc6efc7c4ad76359d551ba6a06f8b6441c34d435d1c92cb03fde12474f5d39f3808cda7c92",
+      "geolocation": [
+        -6.197202023834439,
+        106.88489677708446
+      ],
+      "created_at": "2026-06-26T16:02:06.860Z",
+      "updated_at": "2026-06-26T16:02:06.860Z"
+    }
+  ],
+  "batch": [
+    {
+      "id": "6d1dd133-ca6f-4dff-984b-a6c08daf9e45",
+      "kendaraan_id": "9f2c6225-8d07-47f5-ac28-2db8b56b33a6",
+      "kurir_id": "f9cfdb5a-8b17-4910-b424-b76894b45e26",
+      "status": "terjadwal",
+      "waktu_dibuat": "2026-06-26T16:02:06.902Z",
+      "updated_at": "2026-06-26T16:02:06.902Z"
+    },
+    {
+      "id": "88706f94-3fd9-47af-a851-e6cbca4e255f",
+      "kendaraan_id": "58808ae9-c596-4c3d-af17-b7e1fcc65045",
+      "kurir_id": "d7539272-b3c4-4875-93de-9b92593b23c6",
+      "status": "terjadwal",
+      "waktu_dibuat": "2026-06-26T16:02:06.921Z",
+      "updated_at": "2026-06-26T16:02:06.921Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "18d4fad8-9c6c-4433-85ba-7d1fa9fa43c8",
+      "pelanggan_id": "b5a8c7e1-e16d-4a22-b0b5-5cbd9a469a1e",
+      "status": "Done",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "6d1dd133-ca6f-4dff-984b-a6c08daf9e45",
+      "alamat_jemput": "b9af55036677211ca345a8e2b8c8e80e:c289d8ef62ed5516498453aee3a44c978765ded634e0d4fb017cf1d622c13d3ebbd4cdda4f6084866d94057a9383d901",
+      "alamat_tujuan": "2f88273d7b246e342445742f3b228867:4ad8bafab0ed355fbfd77ce33ec8a5f798a2c0c62e4aa2a28dc9dc15beff4834",
+      "route_sequence": 1,
+      "created_at": "2026-06-26T16:02:06.812Z",
+      "updated_at": "2026-06-26T16:02:07.004Z"
+    },
+    {
+      "id": "14265ff9-34b4-4e47-aeac-711ef34d03a0",
+      "pelanggan_id": "a46ebbd3-fe86-4066-bd2f-ea7f75329de0",
+      "status": "Cancelled",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": null,
+      "alamat_jemput": "95c1a8be5690b936fae14bc68f021cba:5b68a2032e82f671b8db1f1a07387894ed1ee8b47cf990f0fa7a2192d4a239375d336ea36a7f0a9e16ebd9403ae69fe9",
+      "alamat_tujuan": "f43b8f92167ae3ec256fb5e380d9e232:17665f22d4e3b37c2e024f203a5a1a11bf851715a1b9b5eefc27cb93323d49a2",
+      "route_sequence": 0,
+      "created_at": "2026-06-26T16:02:06.816Z",
+      "updated_at": "2026-06-26T16:02:07.001Z"
+    },
+    {
+      "id": "b6258825-5029-49b9-a79a-4fec6d6e33fc",
+      "pelanggan_id": "721e25f9-bd03-40e6-a44f-40ea7a867aaa",
+      "status": "On Route",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "6d1dd133-ca6f-4dff-984b-a6c08daf9e45",
+      "alamat_jemput": "70b5490c5343a6dbf2adab993d49266f:20c1bf4ed50781aa837daaa2e280bcd16d3ff40c591498e52b2a097b84b3d8e113d999ac9cfbf31cb586e6969871c361",
+      "alamat_tujuan": "5242aa95669a2754ad67863c4e5f4d19:94cdcedcbcdaf6ad8e3b1aa21524b3ecaadc8be14f6fe6d3b93d030d1eed9ad4",
+      "route_sequence": 2,
+      "created_at": "2026-06-26T16:02:06.819Z",
+      "updated_at": "2026-06-26T16:02:07.010Z"
+    },
+    {
+      "id": "37be92d1-9a6d-4479-a1ae-6efd25c13d17",
+      "pelanggan_id": "a44adf00-ed53-4d99-aa9f-ba0f60da0401",
+      "status": "On Route",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "88706f94-3fd9-47af-a851-e6cbca4e255f",
+      "alamat_jemput": "c6ea79f4e52c9d4c30bb5547e01742e6:6c1863af2119a5029f5b22ddfdfd6a8992180efb945bf6f86d84f3c42d320ec9438fc3da13a5f8bb5078ac918b68179f",
+      "alamat_tujuan": "764ffa2aad740ec1a632628adac48446:c2820ff128261d9ac941f1ca59b9751bdb76adb1116ca155bef751d74a567691",
+      "route_sequence": 1,
+      "created_at": "2026-06-26T16:02:06.827Z",
+      "updated_at": "2026-06-26T16:02:06.924Z"
+    },
+    {
+      "id": "76b33cab-5f22-4360-bc6b-3afe6ed8c068",
+      "pelanggan_id": "b8658ce0-5d6c-4684-b38f-d6a11fe71e98",
+      "status": "On Route",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "88706f94-3fd9-47af-a851-e6cbca4e255f",
+      "alamat_jemput": "f2da72212f3cf5e4425e49034a52ba3b:31a5f6dec118d930df278ba17f949c4ce684e8319456b8954dff003e11b39da855a282391fbc42e735e9c8dc25ee4266",
+      "alamat_tujuan": "6e65491eb91b1021746f2c35069a18c1:c588bf77846e166d0246023a2439b14e45dbe14407ca87bcaa1ac78697698474",
+      "route_sequence": 2,
+      "created_at": "2026-06-26T16:02:06.832Z",
+      "updated_at": "2026-06-26T16:02:06.926Z"
+    },
+    {
+      "id": "91a8d1f9-147d-4ef2-be93-41e8f3027a86",
+      "pelanggan_id": "c7ff734f-a3b8-476e-89ad-c9cfc9c62b37",
+      "status": "On Route",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "88706f94-3fd9-47af-a851-e6cbca4e255f",
+      "alamat_jemput": "f52c9d5fa958c5dcebe08b4ce120d125:d307350e59515f2055569bc33282dc9d526ef4758df3aaffc65118627981a2a8ab1f591847f8d78ef94acd9e7c56dffe",
+      "alamat_tujuan": "f34212d563a2508a48fc14fefcb0d457:db50223a01e7d7bcd5a6613db998d95a3943c6275126c9580a282741c563655e",
+      "route_sequence": 5,
+      "created_at": "2026-06-26T16:02:06.834Z",
+      "updated_at": "2026-06-26T16:02:06.934Z"
+    },
+    {
+      "id": "747bc0b3-81d5-4cf1-b859-aa79e55351bc",
+      "pelanggan_id": "eb6eae5a-b8c2-49b2-80e8-be7e88572d9a",
+      "status": "On Route",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "88706f94-3fd9-47af-a851-e6cbca4e255f",
+      "alamat_jemput": "f6877cb79238af23498bbb706eb0c723:db92835c0b26813e42582895b91369f69750bfc127e1889fab4da7eff6b7d44a25fd9a71245f97a57cbade24bf584e4d78a49649450ccca6da75a64d98d5da32",
+      "alamat_tujuan": "3f0ed44b9f4c85933c5ed930582f2dc1:975f866c30030d7415a2999b3a38d557cf442add50972c0720ffd5dc09a62a9e",
+      "route_sequence": 6,
+      "created_at": "2026-06-26T16:02:06.837Z",
+      "updated_at": "2026-06-26T16:02:06.936Z"
+    },
+    {
+      "id": "a0804edc-9ac0-4551-8679-2f1650753565",
+      "pelanggan_id": "8250978b-18fb-4c13-becb-7e092dd379c1",
+      "status": "On Route",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "88706f94-3fd9-47af-a851-e6cbca4e255f",
+      "alamat_jemput": "0f53e591eec4d8dda9f6ea67621ca29e:44eff4c5157bf9766f92619970602def846688322e770f0a2586481a4c8e038a9c6fb1e0d3e82a1f25889f6f82195ae8db5e81331ce0929786a73ab83c7cc76a",
+      "alamat_tujuan": "8bbcc9518924bf8a524e36bfcfd52ceb:883680e11039a1f204c12efdacf17513a479c1f7a8952bf8f5e514d71d4a27b9",
+      "route_sequence": 3,
+      "created_at": "2026-06-26T16:02:06.852Z",
+      "updated_at": "2026-06-26T16:02:06.929Z"
+    },
+    {
+      "id": "ab2f906d-3bd3-47d6-97cc-d381b03a94d2",
+      "pelanggan_id": "9c142706-51ab-4662-93e0-5e9d2f2a4e35",
+      "status": "On Route",
+      "tipe": "pickup",
+      "berat_input": null,
+      "batch_id": "88706f94-3fd9-47af-a851-e6cbca4e255f",
+      "alamat_jemput": "141a7f64a243ee6157201a7429c7f805:b57d33e45bd5da6e37ef6eaba6f91f333f1bcd48138bc58372a080cc6efc7c4ad76359d551ba6a06f8b6441c34d435d1c92cb03fde12474f5d39f3808cda7c92",
+      "alamat_tujuan": "a2f242e548ffd40c4a86feb2283abbc6:e07cdb5f8c3bc8536317ace8ac8996b61e71ee2bc8f861470bd01fe5fec36e36",
+      "route_sequence": 4,
+      "created_at": "2026-06-26T16:02:06.863Z",
+      "updated_at": "2026-06-26T16:02:06.931Z"
+    }
+  ],
+  "geocoding_cache": [
+    {
+      "id": 1,
+      "alamat": "ec01973fd1e004d14281221f2fedfaa1e1dd23af7a9df2d9a2f14c31645050b0",
+      "latitude": -6.197202023834439,
+      "longitude": 106.88489677708446,
+      "created_at": "2026-06-26T16:02:06.845Z"
+    }
+  ],
+  "inventaris": [
+    {
+      "id": "detergent",
+      "nama": "Deterjen",
+      "qty": 25,
+      "min_qty": 30,
+      "unit": "kg",
+      "updated_at": "2026-06-26T16:02:07.027Z"
+    },
+    {
+      "id": "softener",
+      "nama": "Pewangi (Softener)",
+      "qty": 40,
+      "min_qty": 8,
+      "unit": "liter",
+      "updated_at": "2026-06-26T16:02:06.740Z"
+    },
+    {
+      "id": "plastic",
+      "nama": "Plastik Packaging",
+      "qty": 100,
+      "min_qty": 20,
+      "unit": "pcs",
+      "updated_at": "2026-06-26T16:02:06.740Z"
+    }
+  ],
+  "pagu_finansial": [
+    {
+      "id": "Bensin-2026-06",
+      "kategori": "Bensin",
+      "tahun_bulan": "2026-06",
+      "pagu_limit": 500000,
+      "terpakai": 200000,
+      "created_at": "2026-06-26T16:02:07.142Z",
+      "updated_at": "2026-06-26T16:02:07.155Z"
+    }
+  ],
+  "transaksi_keuangan": [
+    {
+      "id": "3b8f355e-7780-4649-9c8d-2975d385e6c4",
+      "kategori": "Bensin",
+      "tipe": "outflow",
+      "jumlah": 200000,
+      "keterangan": "Bensin Mobil Operasional",
+      "tanggal": "2026-06-10",
+      "created_at": "2026-06-26T16:02:07.152Z"
+    },
+    {
+      "id": "3ed85b62-13a5-47a9-851a-267da6679a2c",
+      "kategori": "Pemasukan Laundry",
+      "tipe": "inflow",
+      "jumlah": 1000000,
+      "keterangan": "Pemasukan Laundry Minggu ke-1",
+      "tanggal": "2026-06-05",
+      "created_at": "2026-06-26T16:02:07.165Z"
+    }
+  ],
+  "audit_reconciliation": [
+    {
+      "id": "2026-06-01_2026-06-28",
+      "tanggal_mulai": "2026-06-01",
+      "tanggal_selesai": "2026-06-28",
+      "saldo_digital": 800000,
+      "saldo_fisik": 750000,
+      "selisih": -50000,
+      "status": "Audited & Reconciled",
+      "justifikasi": "Selisih Rp 50.000 terpakai untuk tips parkir kurir harian dan belum terinput nota.",
+      "locked": true,
+      "created_at": "2026-06-26T16:02:07.174Z",
+      "updated_at": "2026-06-26T16:02:07.182Z"
+    }
+  ],
+  "offline_queue": [
+    {
+      "id": "73d493f5-8cd1-4aa7-a0de-f3441fbed0d0",
+      "kurir_id": "1958a601-066d-4b4a-9c15-f9d8fbb0a2c5",
+      "action": "Inventory Adjustment",
+      "payload": {
+        "action": "Stock Adjustment",
+        "item_id": "detergent",
+        "change": -25,
+        "previous_qty": 50,
+        "new_qty": 25
+      },
+      "synced": false,
+      "created_at": "2026-06-26T16:02:07.031Z"
+    }
+  ]
+}

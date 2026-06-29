@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f1f5f9;
+  --foreground: #0f172a;
+  --primary: #0d9488;
+  --primary-dark: #0f766e;
+  --critical: #dc2626;
+  --warning: #d97706;
+  --surface: #ffffff;
+  --border: #cbd5e1;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* DC-002: High contrast for courier outdoor readability */
+.courier-surface {
+  background: #ffffff;
+  color: #0a0a0a;
+}
+
+.courier-text {
+  color: #0a0a0a;
+  font-weight: 600;
+}
+
+/* FR-007: Blinking critical stock alert */
+@keyframes blink-critical {
+  0%, 100% { opacity: 1; background-color: #fef2f2; border-color: #dc2626; }
+  50% { opacity: 0.85; background-color: #fee2e2; border-color: #b91c1c; }
+}
+
+.alert-critical-blink {
+  animation: blink-critical 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse-warning {
+  0%, 100% { border-color: #d97706; }
+  50% { border-color: #f59e0b; }
+}
+
+.alert-warning-pulse {
+  animation: pulse-warning 2s ease-in-out infinite;
+}
+
+/* DC-003: Dense admin tables */
+.admin-table th,
+.admin-table td {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8125rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.admin-table th {
+  background: #e2e8f0;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-table tr:hover td {
+  background: #f8fafc;
+}
+
+/* Touch-friendly courier buttons (min 44px) */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
